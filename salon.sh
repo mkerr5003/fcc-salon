@@ -26,5 +26,12 @@ Welcome to My Salon, how can I help you?"
   then 
     MAIN_MENU "I could not find that service. What would you like today?"
   fi
+  echo -e "\nWhat's your phone number?"
+  read 
+  if [[]]
+  then
+    echo -e "\nI don't have a record for that phone number, what's your name?"
+    read $USER_NAME
+  fi
 }
 MAIN_MENU
